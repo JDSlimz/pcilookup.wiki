@@ -4,10 +4,10 @@
 #Comments should begin with '#'  
 
 #A vendor should have no leading tabs and be laid out as follows:  
-#`0000 Vendor Name`
+#0000 Vendor Name
 
 #A direct child of that vendor should have 1 leading tab be laid out as follows:  
-#`	1234 Device`
+#	1234 Device
 
 #A child of a device (sub-device) should have 2 leading tabs and be laid out as follows:  
-#`		0000 1234 Sub Device`
+#		0000 1234 Sub Device
